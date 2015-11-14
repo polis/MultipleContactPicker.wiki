@@ -2,8 +2,8 @@
 ## Android library for multiple contact selection
 
 ![Multiple Contact Picker](https://cloud.githubusercontent.com/assets/602301/11163635/137a27c0-8ad7-11e5-881d-dfde364ecd20.png)
-# designed by: Viacheslav Makhankov mvisl1@gmail.com 
-# devolped by: Vitaliy Polishchuk vitaliy.polishchuk@gmail.com
+**designed by:** Viacheslav Makhankov mvisl1@gmail.com 
+**devolped by:** Vitaliy Polishchuk vitaliy.polishchuk@gmail.com
 
 Steps to use:
 
